@@ -2,32 +2,51 @@
   <img src="assets/perfil-gustavo.svg" alt="Gustavo Henrique · Segurança da Informação · SOC N1" width="1000">
 </p>
 
-# Gustavo Henrique
+<p align="center">
+  <a href="#projetos-em-destaque">Projetos</a> · <a href="#stack">Stack</a> · <a href="#trajetória">Trajetória</a> · <a href="#contato">Contato</a>
+</p>
 
-**Analista de Segurança da Informação Júnior · SOC N1**
+## Sobre mim
 
-Estudo Defesa Cibernética e trabalho com monitoramento e triagem de alertas em um SOC. Meu próximo objetivo é chegar ao N2 e ganhar mais experiência na investigação de incidentes. Fora do trabalho, uso projetos em Linux e automação para colocar em prática o que estudo.
+<img src="assets/sinal-soc.svg" alt="Painel: SOC N1 e Defesa Cibernética" width="840">
 
-[LinkedIn](https://www.linkedin.com/in/gustavo-henric/) · [Projetos selecionados](#projetos-selecionados)
+Sou **analista de Segurança da Informação Júnior (SOC N1)** e estudante de **Defesa Cibernética**. No SOC, monitoro alertas, leio logs e analiso o contexto dos eventos. Fora do trabalho, construo ferramentas em Linux para colocar o que estudo em prática. Meu próximo objetivo é chegar ao N2 e me aprofundar em investigação de incidentes.
 
-## Projetos selecionados
+## Projetos em destaque
 
-| Projeto | O que construí |
-| :--- | :--- |
-| **Antivírus em Debian** | Serviço que monitora mudanças nos arquivos, registra eventos e isola arquivos suspeitos. Integração com ClamAV e validação com o arquivo de teste EICAR. |
-| **[ReconLite](https://github.com/RAPOSOPEGUE/reconlite)** | Ferramenta em Python para identificar serviços de rede e documentar resultados em ambientes autorizados. |
-| **[RadialFlow](https://github.com/RAPOSOPEGUE/RadialFlow)** | Menu radial para reunir operações comuns com arquivos em uma única interface. |
-| **OfficeJager** | Escritório em pixel art para acompanhar tarefas de agentes de IA e aprovar ações externas. |
+<p align="center">
+  <a href="#antivírus-em-debian"><img src="assets/projeto-antivirus.svg" width="390" alt="Antivírus em Debian — ver detalhes"></a>
+  <a href="https://github.com/RAPOSOPEGUE/reconlite"><img src="assets/projeto-recon.svg" width="390" alt="ReconLite — abrir repositório"></a>
+  <a href="https://github.com/RAPOSOPEGUE/RadialFlow"><img src="assets/projeto-radial.svg" width="390" alt="RadialFlow — abrir repositório"></a>
+  <a href="#officejager"><img src="assets/projeto-office.svg" width="390" alt="OfficeJager — ver detalhes"></a>
+</p>
 
-## Ferramentas que uso
+### Antivírus em Debian
+Serviço que monitora mudanças nos arquivos, registra eventos e isola arquivos suspeitos. Integrei o ClamAV e validei a detecção com o arquivo de teste EICAR.
 
-- **No SOC:** SIEM, leitura de logs e triagem de alertas.
-- **Nos projetos:** Linux, Python, Node.js, ClamAV e systemd.
+### ReconLite e RadialFlow
+[**ReconLite**](https://github.com/RAPOSOPEGUE/reconlite) gera relatórios de serviços identificados em ambientes de teste autorizados. [**RadialFlow**](https://github.com/RAPOSOPEGUE/RadialFlow) reúne conversão de imagens, PDFs e operações com ZIP num menu radial para usar direto no gerenciador de arquivos.
+
+### OfficeJager
+Escritório virtual em pixel art que mostra as tarefas dos agentes de IA e permite aprovar ações externas antes que elas sejam executadas.
+
+## Stack
+
+<img src="assets/stack-seguranca.svg" alt="SOC: SIEM, logs e triagem. Sistemas: Linux, TCP/IP e ClamAV. Código: Python, Node.js e Git." width="480">
+
+## Trajetória
+
+- **Experiência:** Analista de Segurança da Informação Júnior, em um SOC N1.
+- **Em andamento:** Defesa Cibernética e Segurança da Informação, Impacta Tecnologia.
+- **Formação técnica:** Análise e Desenvolvimento de Sistemas, ETEC.
 
 <details>
 <summary><strong>English summary</strong></summary>
 
-I'm a junior information security analyst working in a Tier 1 SOC while studying Cyber Defense. My next goal is to move into a Tier 2 role and build more experience investigating incidents. My personal projects focus on Linux, defensive security and automation.
+I'm a junior information security analyst working in a Tier 1 SOC while studying Cyber Defense. My projects focus on Linux, defensive security and automation. My next goal is to move into a Tier 2 role and build more experience investigating incidents.
 
 </details>
 
+## Contato
+
+<a href="https://www.linkedin.com/in/gustavo-henric/"><img src="assets/botao-linkedin.svg" alt="Conectar no LinkedIn" width="165"></a>
