@@ -10,7 +10,7 @@
 
 <img src="assets/sinal-soc.svg" alt="Painel: SOC N1 e Defesa Cibernética" width="840">
 
-Sou **analista de Segurança da Informação Júnior (SOC N1)** e estudante de **Defesa Cibernética**. No SOC, monitoro alertas, leio logs e analiso o contexto dos eventos. Fora do trabalho, construo ferramentas em Linux para colocar o que estudo em prática. Meu próximo objetivo é chegar ao N2 e me aprofundar em investigação de incidentes.
+Sou **analista de Segurança da Informação Júnior (SOC N1)** e estudante de **Defesa Cibernética**. No SOC, monitoro alertas, leio logs e analiso o contexto dos eventos. Fora do trabalho, construo ferramentas em Linux para colocar o que estudo em prática. Quero me tornar **engenheiro de segurança**, com foco em **DevSecOps e AppSec**.
 
 ## Projetos em destaque
 
@@ -32,6 +32,10 @@ Escritório virtual em pixel art que mostra as tarefas dos agentes de IA e permi
 
 ## Stack
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,react,nodejs,js,ts&amp;theme=dark" alt="Python, React, Node.js, JavaScript e TypeScript">
+</p>
+
 <img src="assets/stack-seguranca.svg" alt="SOC: SIEM, logs e triagem. Sistemas: Linux, TCP/IP e ClamAV. Código: Python, Node.js e Git." width="480">
 
 ## Trajetória
@@ -43,7 +47,7 @@ Escritório virtual em pixel art que mostra as tarefas dos agentes de IA e permi
 <details>
 <summary><strong>English summary</strong></summary>
 
-I'm a junior information security analyst working in a Tier 1 SOC while studying Cyber Defense. My projects focus on Linux, defensive security and automation. My next goal is to move into a Tier 2 role and build more experience investigating incidents.
+I'm a junior information security analyst working in a Tier 1 SOC while studying Cyber Defense. My projects focus on Linux, defensive security and automation. My goal is to become a security engineer focused on DevSecOps and application security (AppSec).
 
 </details>
 
